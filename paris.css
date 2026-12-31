@@ -1,0 +1,165 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(
+        #f3cc98,
+        #fff0d4,
+        #f3cc98
+    );
+}
+
+
+/* NAVBAR */
+
+nav {
+    background-color: #214e43;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 10px 48px;
+}
+
+nav h1 {
+    color: white;
+    font-size: 30px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #f3cc98;
+}
+
+
+/* HERO SECTION */
+
+.place-hero {
+    height: 450px;
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+    text-align: center;
+}
+
+.paris {
+    background-image:
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url("paris.jfif")
+git push -u origin mai}
+
+.india {
+    background-image:
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url(indian.jfif)
+}
+
+.israel {
+    background-image:
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url("https://images.unsplash.com/photo-1544967082-d9d25d867d66");
+}
+
+.place-hero h1 {
+    font-size: 50px;
+}
+
+.place-hero p {
+    font-size: 20px;
+}
+
+.place-hero a {
+    background-color: #214e43;
+    color: white;
+
+    text-decoration: none;
+
+    padding: 14px 25px;
+    border-radius: 5px;
+}
+
+
+/* DETAILS */
+
+.details {
+    padding: 40px 10%;
+    line-height: 1.8;
+}
+
+.details h1,
+.details h2,
+.details h3 {
+    color: #214e43;
+}
+
+.details h1 {
+    text-align: center;
+    font-size: 32px;
+}
+
+.details h2 {
+    margin-top: 35px;
+}
+
+.details a {
+    display: inline-block;
+
+    background-color: #214e43;
+    color: white;
+
+    padding: 12px 20px;
+    text-decoration: none;
+
+    border-radius: 5px;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #214e43;
+    color: white;
+
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    nav {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .place-hero h1 {
+        font-size: 35px;
+    }
+
+}
